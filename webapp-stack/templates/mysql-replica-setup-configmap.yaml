@@ -1,8 +1,0 @@
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  name: mysql-replica-setup
-  namespace: {{ .Values.namespace }}
-data:
-  replica-setup.sh: |
-{{ tpl (.Files.Get "mysql/init/replica-setup.sh") . | indent 4 }}
