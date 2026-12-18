@@ -20,6 +20,8 @@ spec:
     metadata:
       labels:
         app: webapp
+      annotations:
+        release: "task5-git-release-1"
 
     spec:
       terminationGracePeriodSeconds: {{ .Values.webapp.terminationGracePeriodSeconds }}
